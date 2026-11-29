@@ -79,7 +79,7 @@
         text-shadow: 0px 0px 5px #000000;
       }
 
-      p {
+      .content p {
         font-family: "Alegreya SC", serif;
         color: #FF0000;
         font-size: 1.75em;
@@ -105,11 +105,46 @@
         width: 100%;
         margin: -2.5% 0 0;
         padding-top: 6%;
+        padding-bottom: 60px;
         min-height: 750px;
+      }
+
+      .page-body p {
+        font-family: "Alegreya SC", serif;
+        color: #FF0000;
+        font-size: 1em;
+        width: 960px;
+        max-width: 100%;
+        margin: 0 auto 30px;
+        padding: 0 120px;
+        text-shadow: 0px 0px 5px #000000;
+      }
+
+      .location-picture {
+        display: block;
+        width: 960px;
+        max-width: 100%;
+        margin: 0 auto 30px;
+        padding: 0 120px;
+      }
+
+      .location-picture img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        box-shadow: 0px 0px 15px #FFFFFF;
       }
 
       @media (max-width: 1200px) {
         .content {
+          width: 80%;
+          padding: 0;
+        }
+
+        .page-body p, .location-picture {
           width: 80%;
           padding: 0;
         }
@@ -131,7 +166,7 @@
         <h1>Locations</h1>
 
         <p>
-         Take a virtual tour through the four sections of the Underworld as you battle through them - Tartarus, Asphodel, Elysium, and Styx. Here you will learn about what they look like, and what to expect in each location.
+         Take a virtual tour through the four sections of the Underworld as you battle through them - Tartarus, Asphodel, Elysium, and Styx. Here you will learn about what they look like, and some basic things to know about each.
         </p>
 
       </div>
@@ -142,7 +177,46 @@
     </div>
 
     <div class="page-body">
-      <!-- Locations content goes here -->
+
+      <p>
+        Tartarus is the first location you must battle through, and where you start your journey. Tartarus is a cold, dark, cellar-esque prison, filled to the brim with angry, restless souls, and is guarded by the treacherous Furies - You are first encountered by Megaera, and are eventually joined by Tisiphone, and Alecto, as you continuously run through it. Littered throughout the various floors are two different traps - floor spike traps, and pressure-plate activated arrows. Both are easily identifiable by distinct squares on the floor, indicating where the spikes will come out, or where arrows will fire towards if you step on them. Because Tartarus is the first region, it is typically considered the easiest, most forgiving section, as it allows newer players to learn the controls of combat before the game dumps all sorts of complx enemies and traps on you.
+      </p>
+
+      <div class="location-picture">
+        <img src="locations-files/tartarus-file.png" alt="Tartarus, the dark and gloomy prison of the underworld">
+      </div>
+
+      <p>
+        Asphodel is a firey, lava filled wasteland, filld with regretful souls that lived insignificant lives, and is the second region you must fight through. This region is guarded by the fearsome Lernaean Bone Hydra, who resides in the vavrious lava pools of the environment. This region places a greater emphasis on environmental hazards, as a large majority of the "floor" areas are lava, and deal continuously increasing rapid damage. This region is a large jump from Tartarus, however is not ususally considered the hardest region.
+      </p>
+
+      <div class="location-picture">
+        <img src="locations-files/asphodel-file.png" alt="Asphodel, the firey, lava filled wastelands of the underworld.">
+      </div>
+
+      <p>
+        Elysium is the third, and often considered the most difficult region of the Underworld. This area is a bright, and peaceful paradise that is reserved only for the greatest of heros and champions that were favoured the most highly by the gods. Albeit beautiful, this area has intense enemies that can easily overwhelm players, including enemies that can respawn, block your attacks, fire exploding projectiles, and much more. This region is guarded by the powerful champions of Elysium, Theseus the hero and Asterius the Minotaur. These two champions work in tandem to bring down many players, and are the second hardest boss fight, in my extremely humble and correct opinion.
+      </p>
+
+      <div class="location-picture">
+        <img src="locations-files/elysium-file.png" alt="Elysium, the eternal paradise for warriors and heros of the Underworld.">
+      </div>
+
+      <p>
+        Styx is the fourth and final region of the Underworld, before you are greeted by the light of the surface. This area consists of winding tunnels, poison, and rats of concerning sizes. Although this is the final region, it is my extremely humble and correct opinion that this is the easiet region, other than tartarus. This is because not only can you decide what rewards you get, but there is no boss fight to get to the surface. Although the region is guarded by the intimidating Cerberus, the three-headed guard dog of the entirety of the Underworld, you are able to... convince him... with, to say, a courtesy payment, and he lets you go. Additionally, this region provides a shop for you to purchase extra boons or hearts at your discretion, and also provides you with a healing fountain when you find Cerberus'... inducement fee.
+      </p>
+
+      <div class="location-picture">
+        <img src="locations-files/styx-file.png" alt="Styx, the cold and heartless outskirts of the Underworld">
+      </div>
+      
+      <p>
+        The surface is the last location you can fight through, and is where you face off against Hades, in the final boss fight of the game. The surface is also the entryway to Greece, which is where you eventually find Persephone. Because of Zagreus' Underworld-born nature, he cannot stay there for long, after defeating Hades. Additionally, the surface is eternally cold and wintery, thanks to the power of Demeter, Goddess of Seasons. Honestly there isn't much else to say about the surface. That's pretty much it.
+      </p>
+
+      <div class="location-picture">
+        <img src="locations-files/surface-file.png" alt="the surface world, forever wintery and desolate">
+      </div>
     </div>
   </body>
 </html>
