@@ -107,11 +107,81 @@
         padding-top: 6%;
         min-height: 750px;
       }
+      
+      .item {
+        margin: 0 120px 60px;
+      }
 
+      .item h2 {
+        margin: 0 0 20px;
+        font-family: "Alegreya SC", serif;
+        font-size: 3.5em;
+        color: #FF0000;
+        text-shadow: 0px 0px 5px FFFFFF;
+      }
+
+      .item-body {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+      }
+
+      .item-description {
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+        padding: 20px;
+        font-size: 1em;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        box-shadow: 0px 0px 5px #FFFFFF;
+        /* yeah i got claude to help me here too the flex thing was all the ai i was trying to get it down with margins and stuff and it just was NOT working out so theres that */
+      }
+
+      .item-image {
+        flex: 0 0 40%;
+        width: 40%;
+        height: auto;
+        display: block;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        box-shadow: 0px 0px 15px #FFFFFF;
+      }
+
+      .item-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+      }
+      
+      .item-card span {
+        padding: 8px;
+        background-color: rgba(1, 18, 6, 0.75);
+        border-radius: 0 0 3px 3px;
+      }
+      
       @media (max-width: 1200px) {
         .content {
           width: 80%;
           padding: 0;
+        }
+        
+        .item {
+          margin: 0 10% 60px;
+        }
+      }
+      
+      @media (max-width: 700px) {
+        .item-body {
+          flex-direction: column;
+        }
+
+        .item-image {
+          flex-basis: auto;
+          width: 100%;
         }
       }
     </style>
@@ -131,7 +201,7 @@
         <h1>Items</h1>
 
         <p>
-         A brief rundown on the different rewards you may encounter within each run, as well as what each of them do for you.
+         This is a brief rundown on the different currency rewards you may encounter within each run, as well as what each of them do for you. This list does not include non-currency items that are lost at the end of each run.
         </p>
 
       </div>
@@ -142,7 +212,38 @@
     </div>
 
     <div class="page-body">
-      <!-- Items content goes here -->
+      <section class="item">
+        <h2>Keepsakes</h2>
+
+        <div class="item-body">
+          <p class="item-description">
+            Keepsakes are specialty items that are only given to Zagreus once his relationship with certain individuals grows strong enough. As you play with them, they will level up, at which point their abilities will grow stronger. Note that in the photo provided, not all the keepsakes are at the 3-star level. The keepsake descriptions are all that of a level 3-star keepsake, however. These keepsakes all grant unique abilities, and have varying durations their effects last - Some are single use, some work as long as they are equipped, etc. The full list of them is as follows:
+            <br>
+            <br>
+            1) Old Spiked Collar - Add 50 HP to your Life Total
+            <br>
+            2) Myrmidian Bracer - Take -30% damage from the front, but take +10% from the back
+            <br>
+            3) Black Shawal - Deal +20% damage striking undamaged foes; also striking foes from behind.
+            <br>
+            4) Pierced Butterfly - Gain +2% damage each time you clear an Encounter without taking damage.
+            <br>
+            5) Bone Hourglass - Items from the Well of Charon have durations increased by +8 Encounters.
+            <br>
+            6) Chthonic Coin Purse - Recieve 150 Charon's Obols to spend as you please (once per escape attempt).
+            <br>
+            7) Skull Earring - Deal +40% damage while at 35% Life or less.
+            <br>
+            8) Distant Memory - Deal +30% damage to distant foes.
+            <br>
+            9) Harpy Feather Duster - Broken urns have a 6% change to contain healing items.
+            <br>
+            10) Lucky Tooth - Automatically restore up to 100 Life when your Life Total is depleted (once per escape attempt).
+          </p>
+
+          <img class="item-image" src="items-files/keepsakes-image.png" alt="screenshot of keepsakes">
+        </div>
+      </section>
     </div>
   </body>
 </html>
