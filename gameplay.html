@@ -108,10 +108,66 @@
         min-height: 750px;
       }
 
+      .gameplay {
+        margin: 0px 120px;
+      }
+      
+      .gameplay h2 {
+        margin: 0px 0px 20px;
+        font-family: "Alegreya SC", serif;
+        font-size: 3.5em;
+        color: #FF0000;
+        text-shadow: 0px 0px 5px #FFFFFF;
+      }
+      
+      .gameplay-body {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+        /*so because i wanted to do largely the same thing here as i did with the items menu so i copied a lot of it but then the gifs and text were not aligning properly and claude ai told me that i should use align items flex start in order to make them base off of each other so i got this from there*/
+      }
+      
+      .gameplay-description {
+        flex: 1;
+        min-width: 0;
+        padding: 20px;
+        margin: 0px 0px 80px;
+        font-size: 1em;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        box-shadow: 0px 0px 5px #FF0000;
+      }
+      
+      .gameplay-image {
+        flex: 0 0 40%;
+        width: 40%;
+        height: auto;
+        display: block;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        box-shadow: 0px 0px 15px #FFFFFF;
+      }
+      
       @media (max-width: 1200px) {
         .content {
           width: 80%;
           padding: 0;
+        }
+
+        .item {
+          margin: 0 10%;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .item-body {
+          flex-direction: column;
+        }
+
+        .item-image {
+          flex-basis: auto;
+          width: 100%;
         }
       }
     </style>
@@ -142,7 +198,37 @@
     </div>
 
     <div class="page-body">
-      <!-- Gameplay content goes here -->
+      <section class="gameplay">
+        <h2>Attack</h2>
+
+        <div class="gameplay-body">
+          <p class="gameplay-description">
+            Describe the basic attack here.
+          </p>
+
+          <img class="gameplay-image" src="gameplay-files/Attack-Demo.gif" alt="Zagreus performing a series of basic attacks">
+        </div>
+
+        <h2>Special</h2>
+
+        <div class="gameplay-body">
+          <p class="gameplay-description">
+            Describe the special here.
+          </p>
+
+          <img class="gameplay-image" src="gameplay-files/Special-Demo.gif" alt="Zagreus using his special">
+        </div>
+
+        <h2>Cast</h2>
+
+        <div class="gameplay-body">
+          <p class="gameplay-description">
+            Describe the cast here.
+          </p>
+
+          <img class="gameplay-image" src="gameplay-files/Cast-Demo.gif" alt="Zagreus using his cast">
+        </div>
+      </section>
     </div>
   </body>
 </html>
