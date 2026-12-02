@@ -328,17 +328,24 @@
       }
 
       .contact-info {
-        margin: 0px auto 5% 100px;
+        margin: 0 50px 5% 120px;
+        max-width: 960px;
       }
 
       .contact-info a {
-        display: inline-block;
+        display: block;
+        box-sizing: border-box;
         padding: 10px 30px;
         font-family: "Alegreya SC", serif;
         font-size: 1.75em;
+        text-align: center;
         text-decoration: none;
         color: #FF0000;
         text-shadow: 0px 0px 5px #FFFFFF;
+      }
+
+      .contact-info .underline {
+        text-decoration: underline;
       }
       
       .buttons a:hover, .buttons a:focus {
@@ -439,7 +446,7 @@
         <img class="zagreus" src="Zagreus.png" alt="Button container deco">
           
           <div class="contact-info">
-            <a href="mailto:myip.d20@gmail.com">If you've got any other questions, feel free to shoot me an email, I'd love to talk about this game more! </a>
+            <a href="mailto:myip.d20@gmail.com">If you've got any other questions, feel free to shoot me an <span class="underline">email</span>, I'd love to talk about this game more!</a>
           </div>
       </div>
     </div>
