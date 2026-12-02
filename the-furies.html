@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <title>GBDA228 Final Project - The Furies</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC&display=swap" rel="stylesheet">
+
+    <!-- Add your W3Schools citation comments here, same as on the home page. -->
+
+    <style>
+      body {
+        margin: 0;
+        background-image: linear-gradient(to bottom right, #011206, #1c542c);
+        background-attachment: fixed;
+        min-height: 100vh;
+      }
+
+      .container {
+        width: 100%;
+        position: relative;
+      }
+
+      .background {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        margin-bottom: 3%;
+        width: 100%;
+        opacity: 0.33;
+      }
+
+      .background img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+      }
+
+      .content {
+        width: 960px;
+        max-width: 100%;
+        margin: auto;
+        padding: 0 120px;
+        position: relative;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 30px;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        color: #FF0000;
+        text-decoration: none;
+        text-shadow: 0px 0px 5px #000000;
+      }
+
+      h1 {
+        font-family: "Alegreya SC", serif;
+        font-size: 7em;
+        text-align: center;
+        color: #FF0000;
+        margin: 120px 0 0;
+        text-shadow: 0px 0px 8px #000000;
+      }
+
+      .box {
+        width: 100%;
+        margin-top: 240px;
+      }
+
+      .box img {
+        display: block;
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+
+      .button-container {
+        background-color: #000000;
+        width: 100%;
+        margin: -2.5% 0 0;
+        padding-top: 6%;
+        min-height: 750px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+
+      .info {
+        margin: 0 50px 5% 120px;
+        max-width: 960px;
+        display: grid;
+        gap: 20px;
+        align-content: start;
+      }
+
+      .info section {
+        padding: 20px 30px;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+      }
+
+      .info h2 {
+        margin: 0 0 10px;
+        font-family: "Alegreya SC", serif;
+        font-size: 2.5em;
+        color: #FF0000;
+      }
+
+      .info p {
+        margin: 0;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        color: #FF0000;
+      }
+
+      .zagreus {
+        display: block;
+        width: 300px;
+        height: 750px;
+        grid-column: 2;
+        align-self: end;
+        object-fit: cover;
+        object-position: left bottom;
+      }
+
+      @media (max-width: 1200px) {
+        .content {
+          width: 80%;
+          padding: 0;
+        }
+
+        h1 {
+          font-size: 4em;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+
+      <div class="background">
+        <img src="boss-files/The-Furies.png" alt="The Furies">
+      </div>
+
+      <div class="content">
+        <a class="back-link" href="characters.html">&larr; Back to Characters</a>
+        <h1>The Furies</h1>
+      </div>
+
+      <div class="box">
+        <img src="Container-Top.png" alt="Container top">
+      </div>
+    </div>
+
+    <div class="button-container">
+      <div class="info">
+        <section>
+          <h2>About</h2>
+          <p>
+            Megaera, Alecto, and Tisiphone are the three Furies, sisters who serve as the Underworld's enforcers and guard Tartarus, the first region of the escape. They also act as Zagreus's tormentors and rivals, and a mix of duty and unusual familiarity shapes their fights with him.
+          </p>
+        </section>
+
+        <section>
+          <h2>Combat</h2>
+          <p>
+            The Furies are fast and aggressive. Expect sweeping whip attacks, quick dashes across the arena, and projectiles you will need to dodge. Keep moving, use your dash to stay out of their reach, and strike when their attack ends.
+          </p>
+        </section>
+      </div>
+
+      <img class="zagreus" src="Zagreus.png" alt="Container deco">
+    </div>
+  </body>
+</html>
