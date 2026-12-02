@@ -169,13 +169,21 @@
       Date retrieved: Dec 1, 2026;
     -->
     
+    <!--
+      Code copied from: https://www.w3schools.com/tags/tryit.asp?filename=tryhtml_link_mailto;
+      Author: W3 Schools;
+      Name: W3Schools Tryit Editor;
+      Description: Assignment requires mailto so they can send emails to me so like i just went to w3 and it took me to this link and i just copied it from there cuz like idrk what else to be doing for this
+      Date retrieved: Dec 2, 2026;
+    -->
+    
     <style>
       body {
         margin: 0;
         background-image: linear-gradient(to bottom right, #011206, #1c542c);
         background-attachment: fixed;
         min-height: 100vh;
-        /* used claude ai to tell me how to explain linear gradient more than w3*/
+        /*asked claude ai how to do a gradient and it spat out background image linear gradient*/
       }
 
       .container {
@@ -230,7 +238,6 @@
         margin-left: 10%;
         margin-top: 10%;
         text-shadow: 0px 0px 5px #000000;
-        /*Used claude ai to talk me through using what values to use on the drop shadows - what each digit placeholder means*/
       }
 
       h2 {
@@ -283,7 +290,7 @@
         min-height: 750px;
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
-        /*used clause ai to help me make the buttons the right size based on the screen size, and also to show me how grid-template-columns works, although im still not the most sure about it - minmax to make the buttons not clip*/
+        /*used clause ai to help me make the buttons not clip into each other*/
         /*ALSO I FORGOT I USED AI TO MOVE THE STUPID FRICKING BLACK BOX THINGY UGH - okay basically i couldnt figure out how to get the black box to line up exactly with the tip of the little decorative thing i put on top of it so i asked claude i was like yo can you do this and boom capisch its done*/
       }
 
@@ -320,6 +327,20 @@
         /*used ai to make this transition for the hover animation because i thought it would be rlly cool to see it fade in and out im ngl i have spent like a solid few minutes just going over and off of the buttons to see the animation again and again*/
       }
 
+      .contact-info {
+        margin: 0px 50px 5% 120px;
+      }
+
+      .contact-info a {
+        display: inline-block;
+        padding: 10px 30px;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.75em;
+        text-decoration: none;
+        color: #FF0000;
+        text-shadow: 0px 0px 5px #FFFFFF;
+      }
+      
       .buttons a:hover, .buttons a:focus {
         color: #000000;
         background-color: #FF0000;
@@ -394,6 +415,7 @@
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-rigin" 
                 allowfullscreen>
+          <!--so this here is the ai part for the youtube video-->
         </iframe>
       </div>
       
@@ -413,10 +435,12 @@
           <li><a href="bosses.html">Bosses</a></li>
           <li><a href="items.html">Items</a></li>
         </ul>
-          <!--asked ai to clarify here to make sure the buttons would actually work cuz i forgot how to do the entire line here of li and a and href-->
 
         <img class="zagreus" src="Zagreus.png" alt="Button container deco">
-
+          
+          <div class="contact-info">
+            <a href="mailto:myip.d20@gmail.com">If you've got any other questions, feel free to shoot me an email, I'd love to talk about this game more! </a>
+          </div>
       </div>
     </div>
   </body>
