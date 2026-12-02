@@ -161,6 +161,14 @@
       Date retrieved: Nov. 29, 2026;
     -->
     
+    <!--
+      Code copied from: https://www.w3schools.com/html/html_iframe.asp;
+      Author: W3 Schools;
+      Name: HTML iFames;
+      Description: So I wanted to input a youtube video and i was gonna ask the prof greg but like i wasnt able to get to class last week and i was lwk stressing tf out tryna get this thing done so like i just asked claude what to do with it and yea
+      Date retrieved: Dec 1, 2026;
+    -->
+    
     <style>
       body {
         margin: 0;
@@ -318,6 +326,25 @@
         /*used ai to tell me which style category things to use, those being hover and focus, to make sure the buttons do the transition thing when i go ove them*/
       }
       
+      .video-wrapper {
+        position: relative;
+        box-sizing: border-box;
+        width: 1200px;
+        max-width: 100%;
+        margin: 60px auto 0;
+        aspect-ratio: 16 / 9;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        overflow: hidden;
+      }
+      
+      .video-wrapper iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      
       @media (max-width: 1200px) {
         .content {
           width: 80%;
@@ -326,9 +353,12 @@
 
         .buttons {
           grid-template-columns: repeat(2, minmax(0, 1fr));
+        /*used ai to estimate what sizes to make these values based on the size of the container when the box shrinks*/
         }
         
-        /*used ai to estimate what sizes to make these values based on the size of the container when the box shrinks*/
+        .video-wrapper {
+          width: 80%;
+        }
       }
       
     </style>
@@ -355,6 +385,17 @@
         </p>
       </div>
 
+      <div class="video-wrapper">
+        <iframe
+                src="https://www.youtube.com/embed/Bz8l935Bv0Y"
+                title="Hades Launch Trailer"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-rigin" 
+                allowfullscreen>
+        </iframe>
+      </div>
+      
       <div class="box">
         <img src="Container-Top.png" alt="Buttons container top">
       </div>
