@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <title>GBDA228 Final Project - The Furies</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        margin: 0;
+        background-image: linear-gradient(to bottom right, #011206, #1c542c);
+        background-attachment: fixed;
+        min-height: 100vh;
+      }
+
+      .container {
+        width: 100%;
+        position: relative;
+      }
+
+      .background {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        margin-bottom: 3%;
+        width: 100%;
+        opacity: 0.33;
+      }
+
+      .background img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+
+      .content {
+        width: 960px;
+        max-width: 100%;
+        margin: auto;
+        padding: 0 120px;
+        position: relative;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 10px 30px;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        text-decoration: none;
+        color: #FF0000;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        transition: color 0.5s, background-color 0.5s;
+      }
+
+      .back-link:hover, .back-link:focus {
+        color: #000000;
+        background-color: #FF0000;
+      }
+
+      h1 {
+        font-family: "Alegreya SC", serif;
+        font-size: 7em;
+        text-align: center;
+        color: #FF0000;
+        margin: 120px 0 0;
+        text-shadow: 0px 0px 10px #000000;
+      }
+
+      .box {
+        width: 100%;
+        margin-top: 240px;
+      }
+
+      .box img {
+        display: block;
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+
+      .button-container {
+        background-color: #000000;
+        width: 100%;
+        margin: -2.5% 0 0;
+        padding-top: 6%;
+        min-height: 750px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+
+      .info {
+        margin: 0 50px 5% 120px;
+        max-width: 960px;
+        display: grid;
+        gap: 20px;
+        align-content: start;
+      }
+
+      .info section {
+        padding: 20px 30px;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+      }
+
+      .info h2 {
+        margin: 0 0 10px;
+        font-family: "Alegreya SC", serif;
+        font-size: 2.5em;
+        color: #FF0000;
+      }
+
+      .info p {
+        margin: 0;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        color: #FF0000;
+      }
+
+      .zagreus {
+        display: block;
+        width: 300px;
+        height: 750px;
+        grid-column: 2;
+        align-self: end;
+        object-fit: cover;
+        object-position: left bottom;
+      }
+
+      @media (max-width: 1200px) {
+        .content {
+          width: 80%;
+          padding: 0;
+        }
+
+        h1 {
+          font-size: 7.5em;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+
+      <div class="background">
+        <img src="boss-files/champs-bg.png" alt="The Furies">
+      </div>
+
+      <div class="content">
+        <a class="back-link" href="bosses.html">Back to Bosses</a>
+        <h1>Lernie, the Lernaean Bone Hydra</h1>
+      </div>
+
+      <div class="box">
+        <img src="Container-Top.png" alt="Container top">
+      </div>
+    </div>
+
+    <div class="button-container">
+      <div class="info">
+        <section>
+          <h2>About</h2>
+          <p>
+            Lernie is the multi-headed, multi-faceted remains of the Lernaean Hydra, becoming Lernie the Bone Hydra. Lernie is the skeletal guardian of Asphodel, residing in the infinitely deep lava pools in the fiery wastelands of Asphodel. While Lernie isn't exactly able to be romanced, Zagreus does eventually grow to be somewhat endeared by them, coming to treat it as sort of a pet. 
+          </p>
+        </section>
+
+        <section>
+          <h2>Combat</h2>
+          <p>
+            Lernie is, in my opinion, one of the easier bosses of the four, as he is largely stationary. It's combat chamber is a large room with four indestructible pillars that can be used for cover, while Lernie themself sits in the center-top of the room.<br>Lernie's attacks are all actually quite simple - Lernie has three main attacks. The first of these is the lunge, at which point Lernie rears back, then lunges forwards towards you, dealing damage. The second is a volley of projectiles, that home in on your position. It is best to destroy these projectiles, as they are slow enough that they are easy targets. Lastly, Lernie is capable of slamming their head down, dealing area of effect damage. Not particularly strong on it's own, Lernie's main head will summon additional heads for support at 2/3 of it's max health, and once more at 1/3 of it's max health. At these points, Lernie's main head becomes invulnerable to all damage until the support heads are defeated.<br>With Extreme Measures, or even without, but summoned on the support heads, there are four variants of attack that can be summoned.<br>The head with bright blue horns specializes in slamming it's head into the ground multiple times, acting as the bludgeoner of the group.<br>The head with the green spikes is able to summon multiple common enemies to the battlefield via small, weak orbs. These orbs are able to be defeated before spawning the enemies.<br>The head with orange frills is able to spit balls of lava, which leave damaging areas on the ground, dealing consistent lava damage to you if you step into it.<br>The head with bright purple spikes is able to fire wave projectiles, the same that you would have seen be generated by Wave-Makers, the common enemy.<br>While none of these heads are particularly difficult to deal with at once, there are always at least three summoned at a time, all the while the main head continues to attack. This can easily become overwhelming for players, and it is my advice to defeat one head at a time, in order to deplete the number of attacks on the screen at a time, as fast as you can.
+          </p>
+        </section>
+      </div>
+
+      <img class="zagreus" src="Zagreus.png" alt="Container deco">
+    </div>
+  </body>
+</html>
