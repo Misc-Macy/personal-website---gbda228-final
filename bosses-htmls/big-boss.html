@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <title>GBDA228 Final Project - Big Boss</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        margin: 0;
+        background-image: linear-gradient(to bottom right, #011206, #1c542c);
+        background-attachment: fixed;
+        min-height: 100vh;
+      }
+
+      .container {
+        width: 100%;
+        position: relative;
+      }
+
+      .background {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        margin-bottom: 3%;
+        width: 100%;
+        opacity: 0.33;
+      }
+
+      .background img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+      }
+
+      .content {
+        width: 960px;
+        max-width: 100%;
+        margin: auto;
+        padding: 0 120px;
+        position: relative;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 10px 30px;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        text-decoration: none;
+        color: #FF0000;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+        transition: color 0.5s, background-color 0.5s;
+      }
+
+      .back-link:hover, .back-link:focus {
+        color: #000000;
+        background-color: #FF0000;
+      }
+
+      h1 {
+        font-family: "Alegreya SC", serif;
+        font-size: 7em;
+        text-align: center;
+        color: #FF0000;
+        margin: 120px 0 0;
+        text-shadow: 0px 0px 10px #000000;
+      }
+
+      .box {
+        width: 100%;
+        margin-top: 240px;
+      }
+
+      .box img {
+        display: block;
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+
+      .button-container {
+        background-color: #000000;
+        width: 100%;
+        margin: -2.5% 0 0;
+        padding-top: 6%;
+        min-height: 750px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+
+      .info {
+        margin: 0 50px 5% 120px;
+        max-width: 960px;
+        display: grid;
+        gap: 20px;
+        align-content: start;
+      }
+
+      .info section {
+        padding: 20px 30px;
+        background-color: #011206;
+        border: 2px solid #FF0000;
+        border-radius: 5px;
+      }
+
+      .info h2 {
+        margin: 0 0 10px;
+        font-family: "Alegreya SC", serif;
+        font-size: 2.5em;
+        color: #FF0000;
+      }
+
+      .info p {
+        margin: 0;
+        font-family: "Alegreya SC", serif;
+        font-size: 1.5em;
+        color: #FF0000;
+      }
+
+      .zagreus {
+        display: block;
+        width: 300px;
+        height: 750px;
+        grid-column: 2;
+        align-self: end;
+        object-fit: cover;
+        object-position: left bottom;
+      }
+
+      @media (max-width: 1200px) {
+        .content {
+          width: 80%;
+          padding: 0;
+        }
+
+        h1 {
+          font-size: 7.5em;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+
+      <div class="background">
+        <img src="../Hades_Character.png" alt="Hades deco again lmao">
+      </div>
+
+      <div class="content">
+        <a class="back-link" href="../bosses.html">Back to Bosses</a>
+        <h1>The God of the Dead</h1>
+      </div>
+
+      <div class="box">
+        <img src="../Container-Top.png" alt="Container top">
+      </div>
+    </div>
+
+    <div class="button-container">
+      <div class="info">
+        <section>
+          <h2>About</h2>
+          <p>
+            The Champions of Elysium are Theseus and Asterius, Asterius more commonly being known as The Minotaur. These two are a famous story from ancient Greek mythology, and have seemingly become quite close in their time together in the Underworld. While Zagreus ends up seemingly geetting along with Asterius quite well, Theseus has maintained his egoistic personality, and looks down on Zagreus quite a bit, calling him "Blackguard", an old derogatory term meaning "scoundrel", or "person without principles".
+          </p>
+        </section>
+
+        <section>
+          <h2>Combat</h2>
+          <p>
+            The battle starts and you are instantly bombarded by hard hitting physical attacks from Asterius and his double-bladed battle axe, as well as projectile attacks from Theseus and his spear throw. This fight can be very easily wipe the floor with players, as the combination of attacks makes many players have to choose between dodging, or attacking.<br>Asterius swings his battle axe three times, dealing huge damage if you are hit. This attack is moderately easy to avoid, because of how slow he swings, and it can usually be dodged by dashing to the opposite side of him. He is also able to perform large jumps across the map to your location, slamming his axe down, dealing massive damage if you are hit. This attack is failry difficult to dodge, as he will land wherever your current position is. The trick here is to dash after he jumps into the air, so he lands just past you. Finally, he is also able to perform a bull rush attack in which he steadies himself for a second before chasing after you, and striking you with his horns. This attack is nearly impossible to dodge, as he homes in on your location constantly - The only way to dodge this is by blocking it with the Shield of Chaos, Aegis, or by dashing through one of the indestructable pillars in the arena, with Asterius right on your tail. Once he reaches 1/2 his max health, he will become invulnerable for a brief period before enhancing all his attacks to deal additional damage, while also dealing them faster, and adding projectiles to the ends of his jump attacks.<br><br>Theseus has two attacks, being his spear throw, and spear spin. Additionally, he holds a shield, making him impervious to damage from the front. When he throws his spear it will also have to return to him, meaning every throw is able to hit you twice. Additionally, his spear spin creates a large area around him, indicated by a flashing white radius. Once you bring him to 1/2 his max health, he will summon the aid of one of the gods, dealing huge area of effect damage all around him, and constantly afterwards. When he initially summons his olympian aid, he is vulnerable to damage from all angles, making this the best time to attack him.<br><br>In my experience, the best way to fight them is to deal with Asterius first, depleting his health completely to zero before even trying to deal any damage to Theseus. Once you do this, you are able to get close and physical with Theseus, also being able to avoid having to dodge the support fire from the summoned gods' aid.
+          </p>
+        </section>
+      </div>
+
+      <img class="zagreus" src="../Zagreus.png" alt="Container deco">
+    </div>
+  </body>
+</html>
